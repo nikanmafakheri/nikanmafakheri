@@ -1,11 +1,12 @@
- <div align="center">
+
+<div align="center">
 
 # Nikan Mafakheri
 
-### Software Engineer
+### Data Engineer
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=500&lines=Software+Engineer;Aspiring+Data+Engineer;Building+Useful+Software" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=550&lines=Data+Engineer;Building+Data+Pipelines;Exploring+Distributed+Systems;Working+with+Big+Data" alt="Typing SVG" />
 </a>
 
 <p>
@@ -23,39 +24,44 @@
 
 ## About Me
 
-I'm a software engineer focused on Python and backend development. I enjoy building applications, designing APIs, and exploring the engineering principles behind reliable software.
+I'm a Data Engineer focused on building data pipelines, working with distributed systems, and exploring modern data infrastructure.
 
-- Building practical projects with Python and modern web technologies.
-- Interested in software architecture, databases, and system design.
-- Always learning, experimenting, and improving my engineering skills.
+I enjoy understanding how data moves through systems, how large-scale processing works, and how to build reliable and scalable data architectures.
+
+- Building batch and real-time data pipelines.
+- Working with distributed data processing technologies.
+- Exploring data storage, replication, and distributed systems.
+- Interested in data infrastructure, automation, and system reliability.
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,mongodb,docker,linux,git,github&perline=5" alt="Technologies I work with" />
+<img src="https://skillicons.dev/icons?i=python,postgres,mongodb,redis,spark,kafka,hadoop,docker,kubernetes,linux,git,github,elasticsearch&perline=6" alt="Tech Stack" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 
 </div>
 
 ## Featured Projects
 
-### [DBN Resume Reviewer](https://github.com/nikanmafakheri/dbn-resume-reviewer)
+### [NYC Taxi – Hadoop & Spark Pipeline](https://github.com/nikanmafakheri/NYC-Taxi-Hadoop-Spark)
 
-An AI-powered resume analysis platform that helps users evaluate their resumes and receive actionable feedback.
+An end-to-end big data project exploring batch and real-time processing using Hadoop MapReduce, Apache Spark, Kafka, and data visualization.
 
-[**Try the live demo →**](https://resume-reviewer-flax.vercel.app)
+### [ClickHouse Cluster](https://github.com/nikanmafakheri/Clickhouse-ha-cluster)
 
-### [Blog API](https://github.com/nikanmafakheri/Blog-django-react-postgres)
+A distributed ClickHouse deployment exploring sharding, replication, fault tolerance, and distributed analytical queries.
 
-A full-stack blog application built with Django REST Framework, React, and PostgreSQL.
+### [Apache Spark Performance Lab](https://github.com/nikanmafakheri/apache_spark_performance_lab)
 
-### [Real-Time Chat Application](https://github.com/nikanmafakheri/RealTime-ChatApp-FastAPI-MongoDB)
+A practical performance benchmarking project exploring Spark execution, partitioning, Adaptive Query Execution (AQE), and configuration tuning.
 
-A real-time chat application built with FastAPI and MongoDB.
+### [ELK Search Log Pipeline](https://github.com/nikanmafakheri/ELK_search_log_pipeline)
 
-### [Weather API](https://github.com/nikanmafakheri/weather_api-FastAPI)
-
-A weather API built with FastAPI.
+A log processing and observability project using Elasticsearch, Logstash, and Kibana.
 
 ## GitHub Statistics
 
